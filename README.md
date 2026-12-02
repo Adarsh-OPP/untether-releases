@@ -10,7 +10,7 @@
   &nbsp;·&nbsp;
   <a href="https://adarsh2626.gumroad.com/l/untether"><b>Buy a licence</b></a>
   &nbsp;·&nbsp;
-  7-day free trial · Windows 10 / 11
+  2-day free trial · Windows 10 / 11
 </p>
 
 ---
@@ -83,8 +83,8 @@ No profiles to set up, no config files, no per-game tweaking. It switches betwee
 
 ## Price
 
-- **7 days free**, every feature included, no card needed.
-- Then a **one-time licence** from [Gumroad](https://adarsh2626.gumroad.com/l/untether). No subscription. One key works on one PC, and updates are included.
+- **2 days free** (48 hours from the first start), every feature included, no card needed.
+- After that you need a **licence key**: a **one-time licence** from [Gumroad](https://adarsh2626.gumroad.com/l/untether). No subscription. One key works on one PC, and updates are included.
 
 ## Help and feedback
 
