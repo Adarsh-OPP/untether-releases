@@ -6,9 +6,9 @@
 <p align="center"><b>Your PS5 DualSense over Bluetooth, with everything it has when it's plugged in.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Adarsh-OPP/untether-releases/releases/latest/download/Untether.exe"><b>⬇ Download Untether.exe</b></a>
+  <a href="https://github.com/Adarsh-OPP/untether-releases/releases/latest/download/Untether.exe"><b>Download Untether.exe</b></a>
   &nbsp;·&nbsp;
-  <a href="https://adarshkin4.gumroad.com/l/untether"><b>Buy a licence</b></a>
+  <a href="https://adarsh2626.gumroad.com/l/untether"><b>Buy a licence</b></a>
   &nbsp;·&nbsp;
   7-day free trial · Windows 10 / 11
 </p>
@@ -29,38 +29,38 @@ No cable. Nothing lost.
 
 ## Features
 
-**DualSense, fully working wirelessly**
-- 🎮 **HD haptics over Bluetooth**: the real game haptics, not rumble imitating them
-- 🎯 **Adaptive triggers**: every resistance and vibration effect the game uses
-- 🌈 **Light bar**: let games colour it, or pick your own colour
-- 🔊 **Controller speaker**: game sounds that are meant for the controller come out of it
-- 🧭 **Gyro and touchpad**: work as they do on a cable
-- ⚪ **Player light** stays on while Untether has your controller, so you can see it's connected
+**DualSense, fully working over Bluetooth**
+- **HD haptics over Bluetooth**: the real game haptics, not rumble imitating them
+- **Adaptive triggers over Bluetooth**: every resistance and vibration effect the game uses
+- **Light bar**: let games colour it, or pick your own colour
+- **Controller speaker**: game sounds that are meant for the controller come out of it
+- **Gyro and touchpad**: work as they do on a cable
+- **Player light** stays on while Untether has your controller, so you can see it's connected
 
 **Every other game works too**
-- 🔁 **Xbox mode, automatically**: games that don't support the DualSense see an Xbox controller instead. Untether works out which is which by itself and remembers it per game
-- 🕹️ **Your own Xbox button layout**, with analog sticks staying analog
-- 🎚️ **Stick dead zone** you can adjust
-- 🔌 **Plug in a cable any time**: Untether steps aside and the game uses the controller directly
+- **Xbox mode, automatically**: games that don't support the DualSense see an Xbox controller instead. Untether works out which is which by itself and remembers it per game
+- **Your own Xbox button layout**, with analog sticks staying analog
+- **Stick dead zone** you can adjust
+- **Plug in a cable any time**: Untether steps aside and the game uses the controller directly
 
 **Made to be left running**
-- 🪶 **Very light**: about 18 MB of RAM and almost no CPU while you play
-- 🔋 **Low battery warning** before your controller dies mid-game
-- 💪 **Haptics strength** slider, from gentle to stronger than the game asks for
-- 🧪 **Test page**: try the haptics, triggers, buttons and sticks before starting a game
-- 🔄 **Automatic updates**: new versions install themselves when you're not playing
-- 💬 **Report a bug from inside the app**: one click, no account needed
+- **Very light**: about 18 MB of RAM and almost no CPU while you play
+- **Low battery warning** before your controller dies mid-game
+- **Haptics strength** slider, from gentle to stronger than the game asks for
+- **Test page**: try the haptics, triggers, buttons and sticks before starting a game
+- **Automatic updates**: new versions install themselves when you're not playing
+- **Report a bug from inside the app**: one click, no account needed
 
 ## Why it's different
 
 | | Plain Bluetooth | Tools that turn it into an Xbox pad | **Untether** |
 |---|:---:|:---:|:---:|
-| HD haptics | ❌ | ❌ | ✅ |
-| Adaptive triggers | ❌ | ❌ | ✅ |
-| Light bar and controller speaker in games | ❌ | ❌ | ✅ |
-| Games that only support Xbox controllers | ⚠️ often not | ✅ | ✅ automatic |
-| Setup | — | manual, several programs | **one click** |
-| Runs in the background | — | varies | ✅ tray icon, ~18 MB RAM |
+| HD haptics over Bluetooth | No | No | **Yes** |
+| Adaptive triggers over Bluetooth | No | No | **Yes** |
+| Light bar and controller speaker in games | No | No | **Yes** |
+| Games that only support Xbox controllers | Often not | Yes | **Yes, automatic** |
+| Setup | - | Manual, several programs | **One click** |
+| Runs in the background | - | Varies | **Tray icon, ~18 MB RAM** |
 
 Untether **keeps your DualSense a DualSense**. It doesn't translate it into something else, which is exactly why the haptics and triggers survive.
 
@@ -73,7 +73,7 @@ Untether **keeps your DualSense a DualSense**. It doesn't translate it into some
 
 No profiles to set up, no config files, no per-game tweaking. It switches between DualSense and Xbox mode by itself.
 
-> **Steam games:** for HD haptics, turn off Steam Input for that game (right-click the game → Properties → Controller → Disable Steam Input).
+> **Steam games:** for full haptic feedback over Bluetooth, turn off Steam Input for that game (right-click the game in Steam → Properties → Controller → Disable Steam Input).
 
 ## Requirements
 
@@ -84,7 +84,7 @@ No profiles to set up, no config files, no per-game tweaking. It switches betwee
 ## Price
 
 - **7 days free**, every feature included, no card needed.
-- Then a **one-time licence** from [Gumroad](https://adarshkin4.gumroad.com/l/untether). No subscription. One key works on one PC, and updates are included.
+- Then a **one-time licence** from [Gumroad](https://adarsh2626.gumroad.com/l/untether). No subscription. One key works on one PC, and updates are included.
 
 ## Help and feedback
 
@@ -93,5 +93,6 @@ Something not working, or a game that doesn't feel right? Open Untether → **Fe
 ## Notes
 
 - Windows may show a blue "Windows protected your PC" screen the first time, because Untether is new and not code-signed yet. Click **More info → Run anyway**.
+- After installing, open Untether from the Start menu (search "Untether"), not from the downloaded file.
 - To remove it: Windows **Settings → Apps → Untether → Uninstall**.
 - Untether isn't made by or affiliated with Sony. DualSense and PlayStation are trademarks of Sony Interactive Entertainment.
