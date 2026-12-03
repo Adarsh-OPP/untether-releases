@@ -10,7 +10,7 @@
   &nbsp;·&nbsp;
   <a href="https://northpadlabs.gumroad.com/l/untether"><b>Buy a licence</b></a>
   &nbsp;·&nbsp;
-  2-day free trial · Windows 10 / 11
+  2-day free trial, then $3.99 once · Windows 10 / 11
 </p>
 
 ---
@@ -25,7 +25,7 @@ Connect the same controller **by Bluetooth** and most of that is gone. Windows g
 
 Untether connects to your controller over Bluetooth and shows games a **wired DualSense**. The game thinks the cable is plugged in and sends everything, and Untether carries it to the controller wirelessly.
 
-No cable. Nothing lost.
+No cable needed.
 
 ## Features
 
@@ -51,18 +51,14 @@ No cable. Nothing lost.
 - **Automatic updates**: new versions install themselves when you're not playing
 - **Report a bug from inside the app**: one click, no account needed
 
-## Why it's different
+## Why Untether
 
-| | Plain Bluetooth | Apps that turn it into an Xbox pad | Big DualSense customisation apps | **Untether** |
-|---|:---:|:---:|:---:|:---:|
-| HD haptics over Bluetooth | No | No | Imitated from your PC's sound | **The game's real haptics** |
-| Adaptive triggers over Bluetooth | No | No | Presets or mods per game | **Exactly as the game made them** |
-| Light bar and controller speaker in games | No | No | Varies | **Yes** |
-| Games that only support Xbox controllers | Often not | Yes | Yes, set up by you | **Yes, automatic** |
-| Setup | - | Several programs and drivers | An app with many settings to learn | **One click** |
-| Runs in the background | - | Varies | Varies | **Tray icon, ~18 MB RAM** |
-
-Untether **keeps your DualSense a DualSense**. It doesn't translate it into something else, which is exactly why the haptics and triggers survive.
+- **The game's own effects.** Games see a wired DualSense, so the haptics and trigger effects are the ones the developers made, not effects generated from your PC's sound.
+- **No extra hardware.** No dongle, no cable: just your PC's Bluetooth.
+- **No Steam needed.** It works with games from any store or launcher.
+- **One click to set up.** The installer also installs the two drivers it needs, so there's nothing to configure.
+- **Xbox mode by itself.** Games without DualSense support get an Xbox controller automatically, and it remembers your choice per game.
+- **Looked after.** Updates install themselves, and you can report a problem from inside the app.
 
 ## Why it's simple
 
@@ -84,7 +80,7 @@ No profiles to set up, no config files, no per-game tweaking. It switches betwee
 ## Price
 
 - **2 days free** (48 hours from the first start), every feature included, no card needed.
-- After that you need a **licence key**: a **one-time licence** from [Gumroad](https://northpadlabs.gumroad.com/l/untether). No subscription. One key works on one PC, and updates are included.
+- After that you need a **licence key**: a **one-time $3.99 licence** from [Gumroad](https://northpadlabs.gumroad.com/l/untether). No subscription. One key works on one PC, and updates are included.
 
 ## Help and feedback
 
