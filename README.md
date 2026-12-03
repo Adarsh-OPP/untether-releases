@@ -6,7 +6,7 @@
 <p align="center"><b>Your PS5 DualSense over Bluetooth, with everything it has when it's plugged in.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Adarsh-OPP/untether-releases/releases/latest/download/Untether.exe"><b>Download Untether.exe</b></a>
+  <a href="https://github.com/Adarsh-OPP/untether-releases/releases/download/setup/Untether-Setup.exe"><b>Download Untether-Setup.exe</b></a>
   &nbsp;·&nbsp;
   <a href="https://adarsh2626.gumroad.com/l/untether"><b>Buy a licence</b></a>
   &nbsp;·&nbsp;
@@ -66,8 +66,8 @@ Untether **keeps your DualSense a DualSense**. It doesn't translate it into some
 
 ## Why it's simple
 
-1. **Download and open `Untether.exe`.** It installs itself. No setup wizard, no admin account needed.
-2. **Click "Install drivers".** Untether downloads the two free, open-source drivers it needs (usbip-win2 and HidHide) from their official pages, checks they're genuine, and installs them. Windows asks for permission once.
+1. **Download and open `Untether-Setup.exe`.** It always fetches the newest version, checks it's genuine, and installs it. No wizard, no admin account needed.
+2. **Click "Yes" once.** Untether then downloads the two free, open-source drivers it needs (usbip-win2 and HidHide) from their official pages, checks they're genuine, and installs them automatically.
 3. **Pair your controller** over Bluetooth (hold **PS + Create** until the light flashes).
 4. **Play.** That's it. Untether starts with Windows and sits in the tray.
 
@@ -93,6 +93,6 @@ Something not working, or a game that doesn't feel right? Open Untether → **Fe
 ## Notes
 
 - Windows may show a blue "Windows protected your PC" screen the first time, because Untether is new and not code-signed yet. Click **More info → Run anyway**.
-- After installing, open Untether from the Start menu (search "Untether"), not from the downloaded file.
+- After installing, open Untether from the Start menu (search "Untether"), not from the downloaded setup file.
 - To remove it: Windows **Settings → Apps → Untether → Uninstall**.
 - Untether isn't made by or affiliated with Sony. DualSense and PlayStation are trademarks of Sony Interactive Entertainment.
