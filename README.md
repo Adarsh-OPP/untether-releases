@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/Adarsh-OPP/untether-releases/releases/download/setup/Untether-Setup.exe"><b>Download Untether-Setup.exe</b></a>
   &nbsp;·&nbsp;
-  <a href="https://adarsh2626.gumroad.com/l/untether"><b>Buy a licence</b></a>
+  <a href="https://northpadlabs.gumroad.com/l/untether"><b>Buy a licence</b></a>
   &nbsp;·&nbsp;
   2-day free trial · Windows 10 / 11
 </p>
@@ -84,7 +84,7 @@ No profiles to set up, no config files, no per-game tweaking. It switches betwee
 ## Price
 
 - **2 days free** (48 hours from the first start), every feature included, no card needed.
-- After that you need a **licence key**: a **one-time licence** from [Gumroad](https://adarsh2626.gumroad.com/l/untether). No subscription. One key works on one PC, and updates are included.
+- After that you need a **licence key**: a **one-time licence** from [Gumroad](https://northpadlabs.gumroad.com/l/untether). No subscription. One key works on one PC, and updates are included.
 
 ## Help and feedback
 
