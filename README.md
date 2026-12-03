@@ -53,14 +53,14 @@ No cable. Nothing lost.
 
 ## Why it's different
 
-| | Plain Bluetooth | Tools that turn it into an Xbox pad | **Untether** |
-|---|:---:|:---:|:---:|
-| HD haptics over Bluetooth | No | No | **Yes** |
-| Adaptive triggers over Bluetooth | No | No | **Yes** |
-| Light bar and controller speaker in games | No | No | **Yes** |
-| Games that only support Xbox controllers | Often not | Yes | **Yes, automatic** |
-| Setup | - | Manual, several programs | **One click** |
-| Runs in the background | - | Varies | **Tray icon, ~18 MB RAM** |
+| | Plain Bluetooth | Apps that turn it into an Xbox pad | Big DualSense customisation apps | **Untether** |
+|---|:---:|:---:|:---:|:---:|
+| HD haptics over Bluetooth | No | No | Imitated from your PC's sound | **The game's real haptics** |
+| Adaptive triggers over Bluetooth | No | No | Presets or mods per game | **Exactly as the game made them** |
+| Light bar and controller speaker in games | No | No | Varies | **Yes** |
+| Games that only support Xbox controllers | Often not | Yes | Yes, set up by you | **Yes, automatic** |
+| Setup | - | Several programs and drivers | An app with many settings to learn | **One click** |
+| Runs in the background | - | Varies | Varies | **Tray icon, ~18 MB RAM** |
 
 Untether **keeps your DualSense a DualSense**. It doesn't translate it into something else, which is exactly why the haptics and triggers survive.
 
